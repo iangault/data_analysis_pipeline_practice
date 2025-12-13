@@ -1,6 +1,10 @@
 ---
 title: Book word count report
-format: html
+format:
+    html:
+        embed-resources: true
+        self-contained: true
+
 ---
 
 ## The most frequent words in the 4 novels we studied:
